@@ -1,11 +1,31 @@
-<div align="center">
+# AR CONTROL LIVE STUDIO (ARCLS) - Broadcast OS v5.1
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+ARCLS es un Sistema Operativo Broadcast profesional diseñado por **ChrisRey91**, integrando control de video, audio, gráficos y automatización en una sola plataforma unificada y robusta.
 
-  <h1>Built with AI Studio</h2>
+## 🛠️ Especificaciones de los Motores
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### 1. Engine-Video (A/B Bus)
+- **Switcher Profesional:** Implementación de buses de Preview y Program con ruteo atómico.
+- **Transiciones:** Motor de transición determinista con soporte para CUT, AUTO (Dissolve) y macros de pánico.
+- **Identidad Visual:** Generación de identidad mediante IA (Gemini 2.5 Flash) integrada en el arranque del sistema.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 2. Engine-Audio (Master Hub)
+- **Control de Precisión:** Mezclador multicanal con ganancia individual y offset de sincronización por fuente.
+- **Broadcast Safety:** Mic Master Lock integrado para prevenir silenciamientos accidentales de la fuente principal durante el aire.
+- **DSP Core:** Procesamiento de dinámica (limiter/compresor) siempre activo para cumplimiento de estándares LUFS.
 
-</div>
+### 3. Engine-Automation & Performance
+- **Sports Rules Engine:** Gestión de marcadores y eventos deportivos con triggers hacia el motor de iluminación.
+- **Live Commerce:** Integración de catálogo SKU para ventas en tiempo real con auditoría de pedidos.
+- **System Health:** Telemetría en tiempo real de CPU, GPU y memoria para asegurar la estabilidad del stream.
+
+## 🕹️ Guía de Inicio
+
+1. **Bootup:** El sistema generará su identidad visual única al arrancar.
+2. **Setup:** Selecciona tu perfil de producción (Podcast, Sports, Sales).
+3. **Go Live:** Presiona el botón maestro para activar los protocolos de seguridad broadcast.
+
+---
+**Desarrollado por ChrisRey91**
+Ingeniería de Sistemas en Tiempo Real | Broadcast Solutions
+[www.arcontrolinteligente.com](https://www.arcontrolinteligente.com)

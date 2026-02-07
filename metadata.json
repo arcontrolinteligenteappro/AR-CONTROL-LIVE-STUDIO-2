@@ -1,0 +1,8 @@
+{
+  "name": "AR CONTROL LIVE STUDIO 2",
+  "description": "Professional Broadcast OS for live production, commerce, and sports.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
